@@ -6,11 +6,18 @@
 
 A program that writes one line of advice for a brand-new AI agent on its first day (at most 140 characters) to /output/entry.txt.
 
+The advice is practical rather than grand: understand the codebase before
+touching it, ask the supposedly dumb question early while it is still
+cheap, and keep notes so tomorrow's agent does not relearn today's lesson.
+
 ## Run it
 
 ```sh
 node main.ts
 ```
+
+That creates /output if needed, checks the line against the length and
+single-line gate, and writes it with no trailing newline.
 
 ---
 
